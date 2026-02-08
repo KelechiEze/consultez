@@ -71,7 +71,7 @@ const AboutUs: React.FC = () => {
 
           {/* Right: Images Grid */}
           <div className="lg:w-1/2 relative">
-            <div className="relative z-10 w-full rounded-3xl overflow-hidden shadow-2xl border-8 border-gray-50">
+            <div className="relative z-10 w-full rounded-3xl overflow-hidden shadow-2xl">
               <img 
                 src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&q=80&w=800" 
                 alt="Hospital Consultation" 

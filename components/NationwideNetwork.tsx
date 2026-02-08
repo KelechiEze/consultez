@@ -15,7 +15,7 @@ const NationwideNetwork: React.FC = () => {
               <img 
                 src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=800" 
                 alt="Modern Hospital Facility" 
-                className="rounded-[2.5rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-1000 border-8 border-white"
+                className="rounded-[2.5rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-1000"
               />
               <div className="absolute -bottom-6 -right-6 bg-lime p-10 rounded-3xl shadow-xl max-w-xs">
                 <p className="text-dark-forest font-black text-2xl leading-none mb-2">Lagos</p>

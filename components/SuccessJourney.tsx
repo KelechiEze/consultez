@@ -16,19 +16,12 @@ const SuccessJourney: React.FC = () => {
                 className="w-full h-auto" 
               />
             </div>
-            <div className="absolute -bottom-10 left-0 w-3/5 rounded-3xl overflow-hidden border-8 border-white shadow-2xl">
-              <img 
-                src="https://images.unsplash.com/photo-1584467541268-b027b0395d2b?auto=format&fit=crop&q=80&w=400" 
-                alt="Medical Equipment" 
-                className="w-full h-auto" 
-              />
-            </div>
+           
             {/* Team floating box */}
             <div className="absolute bottom-10 right-10 bg-white p-4 rounded-xl shadow-lg flex items-center space-x-4">
                 <div className="flex -space-x-3">
                     <img className="w-10 h-10 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=100" alt="Doctor" />
                     <img className="w-10 h-10 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=100" alt="Doctor" />
-                    <img className="w-10 h-10 rounded-full border-2 border-white" src="https://images.unsplash.com/photo-1559839734-2b71f1539127?auto=format&fit=crop&q=80&w=100" alt="Doctor" />
                     <div className="w-10 h-10 rounded-full border-2 border-white bg-lime flex items-center justify-center text-[10px] font-black">20+</div>
                 </div>
                 <div>
